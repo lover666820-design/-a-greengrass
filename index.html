@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Green Grass App</title>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <style>
+        :root {
+            --bg-color: #F5F5DC; /* 米色背景 */
+            --primary-green: #7FB069; /* 柔和草綠 */
+            --dark-green: #4A6D44;
+            --text-color: #5D5D5D;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            width: 85%;
+            padding: 20px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            color: var(--dark-green);
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 14px;
+            margin-bottom: 30px;
+            opacity: 0.8;
+        }
+
+        .btn {
+            background-color: var(--primary-green);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-block;
+            transition: transform 0.2s;
+            box-shadow: 0 4px 15px rgba(127, 176, 105, 0.3);
+            cursor: pointer;
+        }
+
+        .btn:active {
+            transform: scale(0.95);
+            background-color: var(--dark-green);
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 12px;
+            color: #A0A080;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Green Grass</h1>
+        <p>歡迎回來，準備好記錄您的草皮數據了嗎？</p>
+        
+        <button class="btn" onclick="goToForm()">開啟紀錄表單</button>
+    </div>
+
+    <div class="footer">
+        © 2024 Green Grass Management
+    </div>
+
+    <script>
+        function goToForm() {
+            // 請將此處的網址替換為您正確的 Google 表單「回覆」網址 (Viewform)
+            const googleFormUrl = "https://docs.google.com/forms/d/e/您的表單ID/viewform";
+            
+            // 使用 location.href 能確保在手機加入桌面模式下，穩定跳轉不報 404
+            window.location.href = googleFormUrl;
+        }
+    </script>
+
+</body>
+</html>
